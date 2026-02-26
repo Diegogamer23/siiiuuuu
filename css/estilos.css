@@ -1,0 +1,111 @@
+/* 1. IMPORTAR LA FUENTE (Estilo Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+/* 2. ESTILOS GENERALES DEL CUERPO */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #004aad; /* El azul oscuro de la imagen */
+    color: white;
+    padding-top: 50px;
+}
+
+/* 3. LOGO Y ENCABEZADO */
+.logo-contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logo-icon svg {
+    width: 50px;
+    height: 50px;
+    fill: white;
+    margin-right: 15px;
+}
+
+/* 4. TEXTOS DEL HERO */
+.highlight {
+    color: #ffb84d;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center; /* Esto centra el texto horizontalmente */
+    display: block;    /* Asegura que se comporte como un bloque que ocupa todo el ancho */
+}
+
+.hero-text h3 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 40px;
+    text-align: center; /* Esto centra el texto horizontalmente */
+    display: block;   /* Asegura que se comporte como un bloque que ocupa todo el ancho */
+}
+
+/* 5. DISEÑO DE COLUMNAS (Formulario y Video) */
+.main-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.form-section {
+    width: 45%;
+    min-width: 300px;
+    text-align: left;
+}
+
+.video-section {
+    width: 45%;
+    min-width: 300px;
+}
+
+/* 6. ESTILOS DEL FORMULARIO */
+.signup-form input {
+    width: 87%;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+}
+
+.btn-submit {
+    background-color: #00b34d;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    display: block;
+    margin-top: 20px;    
+    margin-left: auto;   
+    margin-right: 15px;
+}
+
+/* 7. ESTILOS DEL VIDEO (Con el borde naranja) */
+.video-container {
+    border: 5px solid #ffb84d; 
+    border-radius: 15px;
+    overflow: hidden;
+    line-height: 0; /* Quita espacios extra abajo */
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 250px; /* Ajusta según necesites */
+}
+
+.btn-info {
+    background-color: #d166db; /* Morado del temario */
+    color: white;
+    padding: 10px;
+    width: 50%;
+    display: block;  
+    margin-top: 20px;      /* Obligatorio para que los márgenes auto funcionen */
+    margin-left: auto;   
+    margin-right: auto;
+    
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+}
